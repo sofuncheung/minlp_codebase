@@ -1,0 +1,12 @@
+# Core
+numpy==1.23
+scipy==1.10
+pandas>=1.5
+
+# Optimization
+cvxpy>=1.4.2
+# Optional: install separately if license is available
+# mosek
+
+# Plotting (optional, not used in HPC runs)
+matplotlib>=3.7

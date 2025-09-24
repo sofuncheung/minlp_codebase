@@ -1,0 +1,12 @@
+# build artifacts
+*.pyc
+__pycache__/
+
+# results and csvs
+*.csv
+results/
+*.sh
+
+pyproject.toml
+minlp.egg-info/
+
